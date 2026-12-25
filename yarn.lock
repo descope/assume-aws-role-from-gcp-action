@@ -47,24 +47,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/client-sts@npm:3.1184.0":
-  version: 3.1184.0
-  resolution: "@aws-sdk/client-sts@npm:3.1184.0"
+"@aws-sdk/client-sts@npm:3.1185.0":
+  version: 3.1185.0
+  resolution: "@aws-sdk/client-sts@npm:3.1185.0"
   dependencies:
-    "@aws-sdk/core": "npm:^3.981.2"
-    "@aws-sdk/credential-provider-node": "npm:^3.972.100"
-    "@aws-sdk/signature-v4-multi-region": "npm:^3.996.52"
-    "@aws-sdk/types": "npm:^3.975.1"
-    "@smithy/core": "npm:^3.41.1"
+    "@aws-sdk/core": "npm:^3.981.3"
+    "@aws-sdk/credential-provider-node": "npm:^3.972.101"
+    "@aws-sdk/signature-v4-multi-region": "npm:^3.996.53"
+    "@aws-sdk/types": "npm:^3.975.2"
+    "@smithy/core": "npm:^3.42.0"
     "@smithy/fetch-http-handler": "npm:^5.8.1"
     "@smithy/node-http-handler": "npm:^4.14.2"
-    "@smithy/types": "npm:^4.20.0"
+    "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/a020d471ddeaed50beceb48fb681e10aa6541d70e06f2b70f497ad6ae5a7d22c2ac335319df096428ac835ce779699b78a379889a130f04fed64c26a0ced0004
+  checksum: 10c0/396a4b5824df69e52b03cf024728cb67d92c866292f15a84bd2c72346962a2d787e1f16210d84e2803e92a6cb7d9aff6ed5b6772bba72a155524b64fd63bee2a
   languageName: node
   linkType: hard
 
-"@aws-sdk/core@npm:^3.981.2, @aws-sdk/core@npm:^3.982.2":
+"@aws-sdk/core@npm:^3.981.3, @aws-sdk/core@npm:^3.982.2":
   version: 3.982.2
   resolution: "@aws-sdk/core@npm:3.982.2"
   dependencies:
@@ -143,7 +143,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/credential-provider-node@npm:^3.540.0, @aws-sdk/credential-provider-node@npm:^3.972.100":
+"@aws-sdk/credential-provider-node@npm:^3.540.0, @aws-sdk/credential-provider-node@npm:^3.972.101":
   version: 3.973.2
   resolution: "@aws-sdk/credential-provider-node@npm:3.973.2"
   dependencies:
@@ -221,7 +221,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/signature-v4-multi-region@npm:^3.996.52, @aws-sdk/signature-v4-multi-region@npm:^3.996.53":
+"@aws-sdk/signature-v4-multi-region@npm:^3.996.53":
   version: 3.996.53
   resolution: "@aws-sdk/signature-v4-multi-region@npm:3.996.53"
   dependencies:
@@ -247,7 +247,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/types@npm:^3.975.1, @aws-sdk/types@npm:^3.975.2":
+"@aws-sdk/types@npm:^3.975.2":
   version: 3.975.2
   resolution: "@aws-sdk/types@npm:3.975.2"
   dependencies:
@@ -1404,7 +1404,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@smithy/core@npm:^3.39.0, @smithy/core@npm:^3.41.1, @smithy/core@npm:^3.42.0, @smithy/core@npm:^3.43.2":
+"@smithy/core@npm:^3.39.0, @smithy/core@npm:^3.42.0, @smithy/core@npm:^3.43.2":
   version: 3.43.3
   resolution: "@smithy/core@npm:3.43.3"
   dependencies:
@@ -2300,7 +2300,7 @@ __metadata:
   resolution: "assume-aws-role-from-gcp-action@workspace:."
   dependencies:
     "@actions/core": "npm:1.11.1"
-    "@aws-sdk/client-sts": "npm:3.1184.0"
+    "@aws-sdk/client-sts": "npm:3.1185.0"
     "@aws-sdk/credential-provider-node": "npm:^3.540.0"
     "@eslint/js": "npm:^9.17.0"
     "@types/node": "npm:^24.0.0"
