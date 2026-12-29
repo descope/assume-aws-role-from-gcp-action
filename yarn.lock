@@ -2310,7 +2310,7 @@ __metadata:
     dotenv: "npm:^18.0.0"
     eslint: "npm:9.39.5"
     eslint-plugin-github: "npm:^6.0.0"
-    eslint-plugin-jest: "npm:29.17.3"
+    eslint-plugin-jest: "npm:29.17.4"
     eslint-plugin-prettier: "npm:^5.1.3"
     googleapis: "npm:170.1.0"
     jest: "npm:30.5.2"
@@ -3258,9 +3258,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jest@npm:29.17.3":
-  version: 29.17.3
-  resolution: "eslint-plugin-jest@npm:29.17.3"
+"eslint-plugin-jest@npm:29.17.4":
+  version: 29.17.4
+  resolution: "eslint-plugin-jest@npm:29.17.4"
   dependencies:
     "@typescript-eslint/utils": "npm:^8.0.0"
   peerDependencies:
@@ -3275,7 +3275,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10c0/d42d65679661491828601909ac30d1d45cddf1aa2d67056e0751ad640d119cb97d849168372886fe97880e4bcf9a93fbf247b3aae81ca990deb7e32617125ba2
+  checksum: 10c0/028b390010741abf03c07da2ded5ec3e8cc7bf30050020db7c9fba066d3f77bb9bca9e02ad758fca6db126ae33dba353a0d6959c1cbcda909a14b3a87626916b
   languageName: node
   linkType: hard
 
