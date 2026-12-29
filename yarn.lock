@@ -47,9 +47,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/client-sts@npm:3.1186.0":
-  version: 3.1186.0
-  resolution: "@aws-sdk/client-sts@npm:3.1186.0"
+"@aws-sdk/client-sts@npm:3.1187.0":
+  version: 3.1187.0
+  resolution: "@aws-sdk/client-sts@npm:3.1187.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.3"
     "@aws-sdk/credential-provider-node": "npm:^3.972.101"
@@ -60,7 +60,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/81a3cd2c5bb665c07b88790f45398c3fc7765522275de731b9b57e9599928c408c9ce25b7a0a27f6120e171c887ef1dd731c0e0393b3d9e12dbacdacf20ab233
+  checksum: 10c0/93bfb28dbe9f8858e277a2e5e47088fbb5472887d2f4801724eaf936a5d310cb9b044fe450170a9c9fa050ce5cedcc9e089314b0aeab4544027010f6c86fb02e
   languageName: node
   linkType: hard
 
@@ -2300,7 +2300,7 @@ __metadata:
   resolution: "assume-aws-role-from-gcp-action@workspace:."
   dependencies:
     "@actions/core": "npm:1.11.1"
-    "@aws-sdk/client-sts": "npm:3.1186.0"
+    "@aws-sdk/client-sts": "npm:3.1187.0"
     "@aws-sdk/credential-provider-node": "npm:^3.540.0"
     "@eslint/js": "npm:^9.17.0"
     "@types/node": "npm:^24.0.0"
