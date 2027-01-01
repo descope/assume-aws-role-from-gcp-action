@@ -2079,14 +2079,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/ncc@npm:0.45.0":
-  version: 0.45.0
-  resolution: "@vercel/ncc@npm:0.45.0"
+"@vercel/ncc@npm:0.45.1":
+  version: 0.45.1
+  resolution: "@vercel/ncc@npm:0.45.1"
   dependencies:
     node-gyp: "npm:latest"
   bin:
     ncc: dist/ncc/cli.js
-  checksum: 10c0/e6b931654c47b0af3b53feebf53760efdc97a0dc6689fbc4b6c37f674150f0396047d0c96d1b02513fe1d43d4ff038050f8752adf58efc849219c9e2775b5f68
+  checksum: 10c0/92d9ca8437ec2751396ee70fd40b315170c6e0f75d3ca25004ee0adfa2da3b3ff46d17eb339745e167181e10ce7f3a7e867a1d8095102c760d65ed006658462c
   languageName: node
   linkType: hard
 
@@ -2307,7 +2307,7 @@ __metadata:
     "@types/node": "npm:^24.0.0"
     "@typescript-eslint/eslint-plugin": "npm:8.75.0"
     "@typescript-eslint/parser": "npm:8.75.0"
-    "@vercel/ncc": "npm:0.45.0"
+    "@vercel/ncc": "npm:0.45.1"
     dotenv: "npm:^18.0.0"
     eslint: "npm:9.39.5"
     eslint-plugin-github: "npm:^6.0.0"
